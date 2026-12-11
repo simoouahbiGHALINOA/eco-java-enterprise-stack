@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-java-enterprise-stack",
+  "iv": "9VOx2KawtxjzHmuf",
+  "authTag": "_1Ks3q8yblJmQN5vQkv62Q",
+  "ciphertext": "3xmnWldDl6eEEhM4fOXAqBsvr8QLXKmb4a7IS_N74GsZhTxachzw-FyFH2rJmcWi_OMHdjRekSSA2Em-oLUbhuwTRUAON9THDXSSTOJf6JuvBLIAst1_1pB_oxFZd1e-FU1ECPUhwtpsRtXNhAwyThnRvqEG5JojMnwUZTbYWslzzysYfbFjQUpdSXRMLl3ofgduZ6m91dJ1A4Ql_fOJjfcmkuCYE6AThIH6ywFdA-LjKMcFhTo58k_s5bYWBgxhpd6Kc0GTLbMUEQZawTto7V6-3shGjdXYAkVKUDsBNPYu1fLmGE_oK5VD-29tH_-ekiVv-du75gF9kRakNbX49VPDu7W8t7Brum4vTSIsoGuSw4Wn9nEPDna2X17TMrlfEfil9QEbmSMx2okZkjYZz5dZ6VN3yOI4xv8G12elSQHTgABJQkpEJ3--m-eF453a8fPQfOcgC3GUKnst6g9ZExvBFZFTmyCkE1slQ1AsAeLkAF2rAVvL7VBj4QtsEnFilumfRKNEY88n4_8Ag9FcirLcspY002p3JSt-EXYCYPw5EngRuFx54Gz2DONEwBgtvw9e-R2Ndpe2YW9gnBP-Q8t1qyio7pozQI6mOUeUqYQoTf3rLEuaQO_py1tyZLdxg-iaW2DYmBZQFdzpROImYCXUt9ATcmDKVtXB9sQ1ZtBOcYunVs6h9SU9hpDHA7utWXBn-wUGOQp7CStkqIsQu0srDXf6opyD0YjHqcY7DvUnjYMyj-xHRrJd-d0-r6KafA",
+  "encryptedAt": "2026-12-11T08:42:56.602Z"
+}
